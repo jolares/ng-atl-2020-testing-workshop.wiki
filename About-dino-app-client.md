@@ -1,0 +1,1 @@
+Summary about dino-app-client
